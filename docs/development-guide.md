@@ -46,7 +46,7 @@ Vite 개발·미리보기 서버와 Spring Boot는 `0.0.0.0`에 바인딩하도�
 ## 구조
 
 ```text
-Solex/
+solex-site/
 ├── frontend/                    Vue 3 + TypeScript + Vite
 │   ├── public/images/           제공 PDF에서 추출한 제품 이미지
 │   ├── public/previews/         구현 화면의 시안 비교용 캡처
