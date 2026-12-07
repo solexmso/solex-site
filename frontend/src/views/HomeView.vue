@@ -20,7 +20,7 @@ import { asset, products, industries, process } from "@/data/company";
           <p class="eyebrow">
             <span class="live-dot"></span> PRECISION POWER. PROVEN PARTNERSHIP.
           </p>
-          <h1>산업의 정밀함,<br />전원에서<br /><em>시작됩니다.</em></h1>
+          <h1>산업의 정밀함,<br />전원에서<br /><em>시작됩니다!</em></h1>
           <p class="hero-description">
             공정을 이해하는 기술, 현장을 이어가는 신뢰.<br />설계부터
             유지보수까지, 쏠렉스의 전원 솔루션.
