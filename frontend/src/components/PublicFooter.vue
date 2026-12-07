@@ -10,7 +10,7 @@ import { navigation } from "@/data/site";
       <div class="public-footer-top">
         <div>
           <BrandLogo />
-          <p>공정을 이해하는 기술,<br />현장을 이어가는 신뢰!</p>
+          <p>공정을 이해하는 기술,<br />현장을 이어가는 신뢰.</p>
         </div>
         <nav aria-label="하단 메뉴">
           <RouterLink v-for="item in navigation" :key="item.to" :to="item.to">{{
