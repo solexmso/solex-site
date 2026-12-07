@@ -21,7 +21,7 @@ jobs:
       run:
         working-directory: frontend
     env:
-      VITE_BASE: /solex-site/
+      VITE_BASE: /
 
     steps:
       - name: Checkout
